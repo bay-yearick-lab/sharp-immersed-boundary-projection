@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "sharp-immersed-boundary-projection: a sharp immersed boundary projection method with second-order pressure"
+authors:
+  - family-names: Bay
+    given-names: Yong Yi
+license: MIT
+version: 1.0.0
+date-released: 2016-07-09
+keywords:
+  - immersed boundary method
+  - projection method
+  - incompressible Navier-Stokes
+  - fractional step
+  - saddle-point system
+preferred-citation:
+  type: thesis
+  title: "Application of Pressure-Projection Algorithms to a Sharp Projection Immersed Boundary Method for the Incompressible Navier-Stokes Equations"
+  authors:
+    - family-names: Bay
+      given-names: Yong Yi
+  year: 2016
+  thesis-type: "M.S. thesis"
