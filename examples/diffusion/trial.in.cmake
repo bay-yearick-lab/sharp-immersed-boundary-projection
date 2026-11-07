@@ -1,0 +1,2 @@
+Partitioning :		@NXPROC@        @NYPROC@        @NZPROC@
+
