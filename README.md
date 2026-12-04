@@ -11,6 +11,8 @@
 
 Yong Yi Bay
 
+*Research code developed at UIUC/NCSA, 2014–2016; released 2026.*
+
 ## Overview
 
 A sharp immersed boundary projection method for the unsteady incompressible Navier-Stokes equations on a staggered (MAC) grid. Fractional-step projection methods normally deliver second-order velocity but only first-order pressure. Here the pressure converges at second order in time and in space:
